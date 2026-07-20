@@ -1,0 +1,67 @@
+# ── Session files ─────────────────────────────────────────────────────────────
+# NEVER commit these — they give full access to your Telegram account
+*.session
+*.session-journal
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+
+# ── Persistent bot data ───────────────────────────────────────────────────────
+data/
+backup_permanent/
+backup_session/
+
+# ── Temporary media downloads ─────────────────────────────────────────────────
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.mp3
+*.ogg
+*.webp
+*.tgs
+*.bin
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.egg-info/
+dist/
+build/
+*.egg
+MANIFEST
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editors ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
